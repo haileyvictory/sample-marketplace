@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "test2",
+  "version": "1.0.10",
+  "description": "A second sample plugin for checking skill installation."
+}
